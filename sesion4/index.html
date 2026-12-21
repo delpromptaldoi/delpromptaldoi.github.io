@@ -446,7 +446,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
 <div id="ui">
   <button id="bNotas" title="Notas (N)">Notas</button>
   <button id="bFull" title="Pantalla completa (F)">Pantalla completa</button>
-  <a href="../">Portal del curso</a>
+  <a href="../" target="_blank" rel="noopener">Portal del curso</a>
 </div>
 
 <main id="stage">
@@ -492,20 +492,10 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
   <aside class="notes">Abre una en directo. Mensaje: no hace falta saber programar; hace falta saber qué quieres que aprenda tu estudiantado y qué no debe hacer la app.</aside>
 </section>
 
-<section class="slide">
-  <div class="kicker">Cronograma</div>
-  <h2>Dos horas y media, seis bloques</h2>
-  <div class="body">
-    <div class="col"><ul class="tl" style="--c:var(--accent)"><li><b style="color:#6ea0ff">17:00 · El encargo en una frase</b><br><span style="color:var(--muted)">Qué recibe, qué devuelve, qué no debe hacer nunca</span></li><li><b style="color:#f59e0b">17:20 · ForjaIA</b><br><span style="color:var(--muted)">Del material a la app probada, en seis pasos</span></li><li><b style="color:#10b981">17:50 · Probar e iterar</b><br><span style="color:var(--muted)">Con material real, hasta que la usarías tú</span></li><li><b style="color:#64748b">18:20 · GitHub y Pages</b><br><span style="color:var(--muted)">Repositorio, subida de ficheros, dirección pública</span></li><li><b style="color:#a855f7">18:50 · Zenodo</b><br><span style="color:var(--muted)">Interruptor, versión 1.0.0, DOI y CITATION.cff</span></li><li><b style="color:#ec4899">19:15 · Tu minuto</b><br><span style="color:var(--muted)">Cada participante enseña lo que ha construido</span></li></ul></div>
-    <div class="col narrow"><div class="note-box warn">Si vamos con retraso, <b>recortar la iteración, nunca la publicación</b>: sin DOI la sesión no cumple su promesa.</div></div>
-  </div>
-  <aside class="notes">Si vamos con retraso, recortar la iteración, nunca la publicación: sin DOI la sesión no cumple su promesa.</aside>
-</section>
-
 <section class="slide dark sep" style="--c:#6ea0ff"><div class="num">1</div><h2>El encargo en una frase</h2><p class="lead">Escríbelo empezando por «una app que». Qué recibe, qué devuelve y qué no debe hacer nunca.</p></section>
 
 <section class="slide">
-  <div class="kicker" style="--c:#6ea0ff">Bloque 1 · 17:00</div>
+  <div class="kicker" style="--c:#6ea0ff">Bloque 1</div>
   <h2>Un buen encargo dice tres cosas</h2>
   <p class="lead">La tercera parte es la que casi todo el mundo olvida.</p>
   <div class="body">
@@ -536,7 +526,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
     <div class="card acc"><p><b>El chatbot libre resta:</b> la mayoría le pedía la respuesta y la copiaba, y no se dieron cuenta de que habían aprendido menos.</p></div>
     <div class="card"><p><b>El tutor protege:</b> el mismo GPT-4, con pistas en lugar de respuestas, no causó ese daño.</p></div>
   </div>
-  <p class="src" style="padding-top:8px">Bastani, Bastani, Sungu et al. «Generative AI without guardrails can harm learning: Evidence from high school mathematics». <i>PNAS</i> 2025. <a href="https://doi.org/10.1073/pnas.2422633122">doi:10.1073/pnas.2422633122</a></p>
+  <p class="src" style="padding-top:8px">Bastani, Bastani, Sungu et al. «Generative AI without guardrails can harm learning: Evidence from high school mathematics». <i>PNAS</i> 2025. <a href="https://doi.org/10.1073/pnas.2422633122" target="_blank" rel="noopener">doi:10.1073/pnas.2422633122</a></p>
 </section>
 
 <section class="slide apr">
@@ -576,7 +566,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
     <div class="card"><p><b>Diseño pedagógico:</b> aprendizaje activo, poca carga cognitiva, paso a paso y soluciones escritas por el profesorado.</p></div>
     <div class="card acc"><p><b>No sustituye la clase:</b> los autores lo proponen para preparar la sesión presencial, como en el aula invertida.</p></div>
   </div>
-  <p class="src" style="padding-top:8px">Kestin, Miller, Klales, Milbourne, Ponti. «AI tutoring outperforms in-class active learning». <i>Scientific Reports</i> 2025. <a href="https://doi.org/10.1038/s41598-025-97652-6">doi:10.1038/s41598-025-97652-6</a></p>
+  <p class="src" style="padding-top:8px">Kestin, Miller, Klales, Milbourne, Ponti. «AI tutoring outperforms in-class active learning». <i>Scientific Reports</i> 2025. <a href="https://doi.org/10.1038/s41598-025-97652-6" target="_blank" rel="noopener">doi:10.1038/s41598-025-97652-6</a></p>
 </section>
 
 <section class="slide apr">
@@ -602,7 +592,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
     </table>
   </div>
   <p class="small" style="margin-top:14px;font-size:17px"><b>Para las apps:</b> una por asignatura, alineada con sus objetivos y su examen, e implantada con el profesorado.</p>
-  <p class="src" style="padding-top:6px">Kulik y Fletcher. «Effectiveness of Intelligent Tutoring Systems: A Meta-Analytic Review». <i>Review of Educational Research</i> 2016;86(1):42–78. <a href="https://doi.org/10.3102/0034654315581420">doi:10.3102/0034654315581420</a>. DE: desviaciones típicas; examen y nivel, medias; implantación, medianas de 4 estudios.</p>
+  <p class="src" style="padding-top:6px">Kulik y Fletcher. «Effectiveness of Intelligent Tutoring Systems: A Meta-Analytic Review». <i>Review of Educational Research</i> 2016;86(1):42–78. <a href="https://doi.org/10.3102/0034654315581420" target="_blank" rel="noopener">doi:10.3102/0034654315581420</a>. DE: desviaciones típicas; examen y nivel, medias; implantación, medianas de 4 estudios.</p>
 </section>
 
 <section class="slide apr dark">
@@ -612,7 +602,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
     <p>Los chatbots están diseñados para dar la respuesta y hacer el trabajo por ti. Dejar que la IA piense por ti hace que aprendas y retengas menos.</p>
     <p>Los «modos estudio» añadidos a un chatbot general no lo corrigen: el incentivo del producto sigue siendo dar la respuesta. Hace falta IA <b>diseñada desde el origen</b> para que la persona aprenda.</p>
   </div>
-  <p class="src">Andrew Ng, cofundador de Google Brain y Coursera. «We need better ways to use AI to learn». <i>The Batch</i>, 11 dic. 2026. <a href="https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn">deeplearning.ai/the-batch</a></p>
+  <p class="src">Andrew Ng, cofundador de Google Brain y Coursera. «We need better ways to use AI to learn». <i>The Batch</i>, 11 dic. 2026. <a href="https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn" target="_blank" rel="noopener">deeplearning.ai/the-batch</a></p>
 </section>
 
 <section class="slide apr">
@@ -651,10 +641,10 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
   <aside class="notes">Recordar la convención de nombres: palabra española acabada en -ia. El nombre queda fijado en el DOI. Un paciente simulado sirve igual para un cliente, un testigo o una familia: la estructura importa más que el tema.</aside>
 </section>
 
-<section class="slide dark sep" style="--c:#f59e0b"><div class="num">2</div><h2>ForjaIA</h2><p class="lead">Del material a una app probada y lista para publicar, en seis pasos.</p><p style="font-size:18px;color:#c9d3e6;margin-top:6px">30 minutos · <a href="https://fborrasumh.github.io/forja_ai/" target="_blank" rel="noopener"><b style="color:#f59e0b">Abrir ForjaIA ↗</b></a></p></section>
+<section class="slide dark sep" style="--c:#f59e0b"><div class="num">2</div><h2>ForjaIA</h2><p class="lead">Del material a una app probada y lista para publicar, en seis pasos.</p><p style="font-size:18px;color:#c9d3e6;margin-top:6px"><a href="https://fborrasumh.github.io/forja_ai/" target="_blank" rel="noopener"><b style="color:#f59e0b">Abrir ForjaIA ↗</b></a></p></section>
 
 <section class="slide">
-  <div class="kicker" style="--c:#f59e0b">Bloque 2 · 17:20</div>
+  <div class="kicker" style="--c:#f59e0b">Bloque 2</div>
   <h2><a href="https://fborrasumh.github.io/forja_ai/" target="_blank" rel="noopener"><b>ForjaIA</b></a>, seis pasos</h2>
   <div class="body"><div class="flow" style="gap:6px"><div class="card" style="padding:14px 10px"><span class="ico">📥</span><h3 style="font-size:16px">1 · Material</h3><p style="font-size:13.5px;margin-top:4px">Pega la ficha del encargo o sube la guía docente.</p></div><div class="arr">→</div><div class="card" style="padding:14px 10px;border:2px solid #f59e0b"><span class="ico">❓</span><h3 style="font-size:16px">2 · Preguntas</h3><p style="font-size:13.5px;margin-top:4px">Lo que ha entendido, lo que da por hecho y hasta tres preguntas.</p></div><div class="arr">→</div><div class="card" style="padding:14px 10px"><span class="ico">🪪</span><h3 style="font-size:16px">3 · Autoría</h3><p style="font-size:13.5px;margin-top:4px">Nombre, afiliación, ORCID, contribución y licencia.</p></div><div class="arr">→</div><div class="card" style="padding:14px 10px"><span class="ico">🏗️</span><h3 style="font-size:16px">4 · Construcción</h3><p style="font-size:13.5px;margin-top:4px">La IA diseña y programa; ForjaIA añade el andamiaje y revisa el código.</p></div><div class="arr">→</div><div class="card" style="padding:14px 10px"><span class="ico">🧪</span><h3 style="font-size:16px">5 · Pruebas</h3><p style="font-size:13.5px;margin-top:4px">Escritorio, tableta y móvil; primero con IA simulada, luego con tu clave.</p></div><div class="arr">→</div><div class="card" style="padding:14px 10px"><span class="ico">📦</span><h3 style="font-size:16px">6 · Publicación</h3><p style="font-size:13.5px;margin-top:4px">Descarga index.html, README, CITATION.cff, LICENSE y .zenodo.json.</p></div></div></div>
   <div class="note-box warn">El paso 2 es donde se decide todo: <b>«lo que doy por hecho»</b> te dice cómo ha entendido tu encargo. Corrígelo ahí: es más barato que rehacer la app. Y escribe los límites dentro del encargo: no hay casillas para ellos.</div>
@@ -665,7 +655,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
 <section class="slide dark sep" style="--c:#10b981"><div class="num">3</div><h2>Probar e iterar</h2><p class="lead">Hasta que la usarías tú con tus estudiantes.</p></section>
 
 <section class="slide">
-  <div class="kicker" style="--c:#10b981">Bloque 3 · 17:50</div>
+  <div class="kicker" style="--c:#10b981">Bloque 3</div>
   <h2>Probar hasta que la usarías tú</h2>
   <p class="lead">Ninguna aplicación sale bien a la primera. Tres pruebas con material real bastan para saber qué falta.</p>
   <div class="body">
@@ -697,7 +687,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
 <section class="slide dark sep" style="--c:#64748b"><div class="num">4</div><h2>GitHub y Pages</h2><p class="lead">De unos ficheros en tu ordenador a una dirección pública.</p></section>
 
 <section class="slide">
-  <div class="kicker" style="--c:#64748b">Bloque 4 · 18:20</div>
+  <div class="kicker" style="--c:#64748b">Bloque 4</div>
   <h2>GitHub: de un fichero a una dirección</h2>
   <div class="body"><div class="flow"><div class="card"><span class="step-n" style="--c:#334155;margin:0 auto 8px">1</span><h3>Repositorio nuevo</h3><p style="font-size:15px;margin-top:6px">Público, con el nombre que llevará la aplicación.</p></div><div class="arr">→</div><div class="card"><span class="step-n" style="--c:#334155;margin:0 auto 8px">2</span><h3>Sube los ficheros</h3><p style="font-size:15px;margin-top:6px">Arrastra a la web de GitHub el paquete que descargaste de ForjaIA.</p></div><div class="arr">→</div><div class="card"><span class="step-n" style="--c:#334155;margin:0 auto 8px">3</span><h3>Settings → Pages</h3><p style="font-size:15px;margin-top:6px">Publicar desde la rama principal, carpeta raíz.</p></div><div class="arr">→</div><div class="card"><span class="step-n" style="--c:#334155;margin:0 auto 8px">4</span><h3>Espera un minuto</h3><p style="font-size:15px;margin-top:6px">Y tu aplicación vive en tuusuario.github.io/tuapp.</p></div></div></div>
   <div class="note-box">GitHub Pages tarda <b>entre uno y tres minutos</b> en publicar. No recargues sin parar: espera y vuelve.</div>
@@ -707,7 +697,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
 <section class="slide dark sep" style="--c:#a855f7"><div class="num">5</div><h2>Zenodo y el DOI</h2><p class="lead">El paso que más se falla. Y el que convierte tu app en una obra citable.</p></section>
 
 <section class="slide">
-  <div class="kicker" style="--c:#a855f7">Bloque 5 · 18:50 · El paso que más se falla</div>
+  <div class="kicker" style="--c:#a855f7">Bloque 5 · El paso que más se falla</div>
   <h2>En Zenodo, el orden importa</h2>
   <p class="lead">El DOI no lo genera Zenodo cuando quieres: lo genera cuando publicas una versión con el interruptor ya encendido.</p>
   <div class="body">
@@ -755,7 +745,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
 </section>
 
 <section class="slide">
-  <div class="kicker" style="--c:#ec4899">Bloque 6 · 19:15 · Tu minuto</div>
+  <div class="kicker" style="--c:#ec4899">Bloque 6 · Tu minuto</div>
   <h2>Sesenta segundos, tres frases</h2>
   <div class="body">
     <div class="cards c3">
@@ -764,7 +754,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
       <div class="card" style="border-top:4px solid #ec4899"><span class="step-n" style="--c:#ec4899">3</span><h3 style="margin-top:8px">Qué no hace</h3><p>La restricción que le pusiste, que es lo que la distingue de un chatbot cualquiera.</p></div>
     </div>
   </div>
-  <aside class="notes">Cronometrar de verdad. Con muchos participantes, esto se hace por salas pequeñas.</aside>
+  <aside class="notes">Con muchos participantes, esto se hace por salas pequeñas.</aside>
 </section>
 
 <section class="slide">
@@ -782,7 +772,7 @@ body.lectura .cx { grid-template-columns: 46px 1fr 60px; }
     <li>Pruébala con el caso tramposo antes de dársela a tus estudiantes.</li>
     <li>Cítala con su DOI y ponla en tu CV.</li>
   </ul>
-  <p style="margin-top:22px;font-size:19px;color:#c9d3e6">Portal del curso: <a href="../" style="color:#9cc0ff">fborrasumh.github.io/pdi_ia2027</a> · Catálogo: <a href="https://fborrasumh.github.io/ia/" style="color:#9cc0ff">fborrasumh.github.io/ia</a></p>
+  <p style="margin-top:22px;font-size:19px;color:#c9d3e6">Portal del curso: <a href="../" style="color:#9cc0ff" target="_blank" rel="noopener">fborrasumh.github.io/pdi_ia2027</a> · Catálogo: <a href="https://fborrasumh.github.io/ia/" style="color:#9cc0ff" target="_blank" rel="noopener">fborrasumh.github.io/ia</a></p>
   <aside class="notes">Cierre del curso. Agradecer y recordar el formulario de la galería.</aside>
 </section>
 
