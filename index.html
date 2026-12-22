@@ -223,7 +223,6 @@ table.dt td:first-child { font-weight: 600; }
 .rec .rt { display: block; font-weight: 600; font-size: 14px; }
 .rec .rs { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; }
 .rec.off { opacity: .75; cursor: default; }
-.recp { display: block; text-align: center; font-size: 13px; font-weight: 600; color: var(--c); padding: 10px 6px; }
 @media (max-width: 760px) { .cal { grid-template-columns: 1fr; } .tzgrid { grid-template-columns: 1fr; } }
 .sapp a { color: var(--c); font-weight: 600; text-decoration: none; }
 .sapp a:hover { text-decoration: underline; }
@@ -367,12 +366,6 @@ const LINKS = {
     2: "https://www.youtube.com/watch?v=tpnDSNzpdpg&list=PLN4bxqvziwLM&index=2",
     3: "https://www.youtube.com/watch?v=VHsoHOUVYk8&list=PLN4bxqvziwLM&index=3",
     4: "https://www.youtube.com/watch?v=bFZXTHNCpWQ&list=PLN4bxqvziwLM&index=4"
-  },
-  pildoras: {   // primera píldora de cada sesión en la lista de YouTube PLXfxa77IEWlc
-    1: "https://www.youtube.com/watch?v=OwDte5731zI&list=PLXfxa77IEWlc&index=1",
-    2: "https://www.youtube.com/watch?v=PL2tLcTadME&list=PLXfxa77IEWlc&index=14",
-    3: "https://www.youtube.com/watch?v=6NVUA5v1kcQ&list=PLXfxa77IEWlc&index=23",
-    4: "https://www.youtube.com/watch?v=1CKKqTZos0Y&list=PLXfxa77IEWlc&index=31"
   }
 };
 const CATALOGO = "https://fborrasumh.github.io/ia/";
@@ -783,9 +776,8 @@ const NEW = {
   "galP": "Las aplicaciones que cree cada participante en la sesión 4 se publican en su propio GitHub Pages y se reúnen en un apartado común del catálogo Herramientas IA para la academia.",
   "galBtn": "Ver la galería",
   "recH": "Grabaciones de las sesiones",
-  "recLead": "Cada sesión completa y sus píldoras por temas, en YouTube.",
+  "recLead": "La grabación completa de cada sesión, en YouTube.",
   "recSoon": "Disponible tras la sesión",
-  "recPills": "Ver las píldoras",
   "api4": "Equipos de agentes trabajan en paralelo (tres evaluadores en TFG Evaluator, seis lentes en RefinIA) y entregan documentos completos.",
   "eth4": "Los informes simulados (TFG Evaluator, RefinIA, RevistaFit) orientan, pero no sustituyen a la evaluación ni a la revisión por pares reales.",
   "footOrg": "Study Abroad · Vicerrectorado de Relaciones Internacionales · Universidad Miguel Hernández de Elche",
@@ -857,9 +849,8 @@ const NEW = {
   "galP": "The apps each participant builds in session 4 are published on their own GitHub Pages and gathered in a shared section of the AI tools for academia catalogue.",
   "galBtn": "View the gallery",
   "recH": "Session recordings",
-  "recLead": "Each full session and its short topic videos, on YouTube (in Spanish).",
+  "recLead": "The full recording of each session, on YouTube (in Spanish).",
   "recSoon": "Available after the session",
-  "recPills": "Watch the short videos",
   "api4": "Teams of agents work in parallel (three assessors in TFG Evaluator, six lenses in RefinIA) and deliver complete documents.",
   "eth4": "Simulated reports (TFG Evaluator, RefinIA, RevistaFit) give guidance but do not replace real assessment or peer review.",
   "footOrg": "Study Abroad · Vice-Rectorate for International Relations · Universidad Miguel Hernández de Elche",
@@ -931,9 +922,8 @@ const NEW = {
   "galP": "As aplicações que cada participante criar na sessão 4 são publicadas no seu próprio GitHub Pages e reunidas numa secção comum do catálogo Ferramentas de IA para a academia.",
   "galBtn": "Ver a galeria",
   "recH": "Gravações das sessões",
-  "recLead": "Cada sessão completa e as suas pílulas por temas, no YouTube (em espanhol).",
+  "recLead": "A gravação completa de cada sessão, no YouTube (em espanhol).",
   "recSoon": "Disponível após a sessão",
-  "recPills": "Ver as pílulas",
   "api4": "Equipas de agentes trabalham em paralelo (três avaliadores no TFG Evaluator, seis lentes no RefinIA) e entregam documentos completos.",
   "eth4": "Os relatórios simulados (TFG Evaluator, RefinIA, RevistaFit) orientam, mas não substituem a avaliação nem a revisão por pares reais.",
   "footOrg": "Study Abroad · Vice-Reitoria de Relações Internacionais · Universidad Miguel Hernández de Elche",
@@ -1397,7 +1387,7 @@ function render(){
   document.getElementById("galBtn").href = LINKS.galeria || CATALOGO;
   document.getElementById("recs").innerHTML = L.sessions.map((s, i) => { const n = i + 1, u = LINKS.grabaciones[n];
     const inner = `<i class="ti ti-player-play-filled"></i><span class="rn">${esc(L.session)} ${n}</span><span class="rt">${esc(s.t)}</span>${u ? "" : `<span class="rs">${esc(L.recSoon)}</span>`}`;
-    return u ? `<div style="--c:var(${SES_COLOR[n]})"><a class="rec" href="${u}" target="_blank" rel="noopener">${inner}</a><a class="recp" href="${LINKS.pildoras[n]}" target="_blank" rel="noopener"><i class="ti ti-playlist"></i> ${esc(L.recPills)}</a></div>`
+    return u ? `<a class="rec" style="--c:var(${SES_COLOR[n]})" href="${u}" target="_blank" rel="noopener">${inner}</a>`
              : `<div class="rec off" style="--c:var(${SES_COLOR[n]})">${inner}</div>`; }).join("");
 
   const list = (id, arr) => { document.getElementById(id).innerHTML = arr.map(x => `<li>${esc(x)}</li>`).join(""); };
